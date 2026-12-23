@@ -1,0 +1,33 @@
+### Hi, I'm Haojie Yang 👋
+
+逆向爱好者 · 软件开发爱好者 · 重度 AI 使用者。
+
+平时喜欢折腾底层与逆向，也喜欢借助 **AI** 把脑子里的想法快速落地，开发自己真正需要的工具和软件。
+
+🌐 主站：[指尖轻触 · haojieyang.cn](https://haojieyang.cn/)
+
+---
+
+#### 我在做什么
+
+- 🔍 **逆向与底层探索**：喜欢拆解原理、研究协议与系统机制，弄清楚软件背后是怎么跑起来的。
+- 🤖 **AI 驱动开发**：重度 AI 使用者，把 AI 当成日常开发搭档，从想法验证、架构搭建到打磨上线，高频打造顺手的效率工具与应用。
+- 📱 **HarmonyOS 独立开发**：关注原生体验、本机优先与简洁克制的交互设计。
+
+---
+
+#### 精选作品
+
+- **[RHDESK · 指尖轻触](https://desk.haojieyang.cn/)** `已发布`
+  为 HarmonyOS 手机与平板打造的远程桌面工具，兼容 RustDesk 电脑端，支持平板大屏工作区、同账号设备接续与 HUKS 本机加密。
+  👉 [产品官网](https://desk.haojieyang.cn/) · [获取入口](https://rhdesk.haojieyang.cn/)
+
+- **TeXFlow** `研发中`
+  面向 HarmonyOS 手机、平板与电脑的离线中文 LaTeX 科研写作与排版工作台，内置本地 XeLaTeX 编译、Overleaf 式三栏自适应工作区与 SyncTeX 正反向精准定位。
+
+---
+
+#### 联系我
+
+- 个人主站：[https://haojieyang.cn](https://haojieyang.cn/)
+- 电子邮箱：[haojieyang04@outlook.com](mailto:haojieyang04@outlook.com)
