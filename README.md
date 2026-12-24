@@ -23,8 +23,12 @@
   👉 [产品官网](https://desk.haojieyang.cn/) · [获取入口](https://rhdesk.haojieyang.cn/)
 
 - **[VeriGate](https://github.com/haojieyang0517/VeriGate)** `开源 · MIT`
-  面向 AI 生成 Python 代码的确定性形式化验证门禁——用数学证明而非“凭感觉”把好最后一道质量与安全关。纯本地、零 LLM API 依赖、严格只读，整合 **Z3 SMT + CrossHair 符号执行 + Hypothesis 属性测试 + SymPy + 静态安全分析**，内置 CLI、本地 Web UI 与 MCP Server。
+  面向 AI 生成 Python 代码的确定性形式化验证门禁（通用裁判机）——用数学证明而非“凭感觉”把好最后一道质量与安全关。纯本地、零 LLM API 依赖、严格只读，整合 **Z3 SMT + CrossHair 符号执行 + Hypothesis 属性测试 + SymPy + 静态安全分析**，内置 CLI、本地 Web UI 与 MCP Server。
   👉 [GitHub 仓库](https://github.com/haojieyang0517/VeriGate)
+
+- **[VeriForge](https://github.com/haojieyang0517/VeriForge)** `开源`
+  与 VeriGate 配套的 **Verifiable-by-Design Python 工程锻造底座与 Vericoding CLI**，覆盖后端状态机（Backend FSM）、数据处理/科学计算（DataProc/SciComp）与算法三域示范蓝图；通过 OS 级只读沙箱、SHA-256 信任根、8 道确定性机器门禁（**Pyright strict + Astral ty + Hypothesis + Pandera + jaxtyping + CrossHair/Z3**）与 in-toto v1 存证，让代码从第一行起就“天生可验证”。
+  👉 [GitHub 仓库](https://github.com/haojieyang0517/VeriForge)
 
 - **TeXFlow** `研发中`
   面向 HarmonyOS 手机、平板与电脑的离线中文 LaTeX 科研写作与排版工作台，内置本地 XeLaTeX 编译、Overleaf 式三栏自适应工作区与 SyncTeX 正反向精准定位。
